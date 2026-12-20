@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>مسجد أبو عبيدة بن الجراح | العد التنازلي لرمضان 1448 هـ</title>
+    <meta
+      name="description"
+      content="تابع العد التنازلي المبارك لشهر رمضان 1448 هـ (الاثنين 8 فيفري 2027) من مسجد أبو عبيدة بن الجراح مع شريط تقدم العام الهجري وأدعية استقبال الشهر الفضيل."
+    />
+    <meta name="theme-color" content="#031812" />
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ar_AR" />
+    <meta property="og:site_name" content="مسجد أبو عبيدة بن الجراح" />
+    <meta
+      property="og:title"
+      content="مسجد أبو عبيدة بن الجراح – العد التنازلي لشهر رمضان 1448 هـ"
+    />
+    <meta
+      property="og:description"
+      content="كم بقي على رمضان؟ تابع العد التنازلي المباشر لشهر رمضان المبارك الموافق ليوم الاثنين 8 فيفري 2027، وشارك الأجر والتهاني مع الأحبة عبر فيسبوك وواتساب."
+    />
+    <meta
+      property="og:image"
+      content="/src/assets/images/ramadan_og_preview_1797748011647.jpg"
+    />
+    <meta property="og:image:alt" content="هلال رمضان وفوانيس مضيئة باسم مسجد أبو عبيدة بن الجراح" />
+
+    <!-- Twitter / X Social Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="مسجد أبو عبيدة بن الجراح – العد التنازلي لرمضان 1448 هـ"
+    />
+    <meta
+      name="twitter:description"
+      content="العد التنازلي المباشر لشهر رمضان المبارك 1448 هـ (الاثنين 8 فيفري 2027) مع أدعية روحانية متجددة ومشاركة سريعة."
+    />
+    <meta
+      name="twitter:image"
+      content="/src/assets/images/ramadan_og_preview_1797748011647.jpg"
+    />
+
+    <!-- Favicon (Delicate Gold Crescent SVG) -->
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23031812'/%3E%3Cpath d='M38 14a18 18 0 1 0 12 31.3A14.5 14.5 0 1 1 38 14z' fill='%23E8C15A'/%3E%3C/svg%3E"
+    />
+
+    <!-- Google Fonts: Amiri (Islamic Serif), Tajawal (Modern Arabic Sans), Orbitron (Digital Countdown) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Orbitron:wght@500;700&family=Tajawal:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Prevent flash of wrong theme before React hydrates -->
+    <script>
+      (function () {
+        try {
+          var allowed = ['emerald', 'midnight', 'lantern', 'dawn', 'daylight'];
+          var saved = window.localStorage.getItem('abu-ubaydah-theme');
+          var theme = allowed.indexOf(saved) !== -1 ? saved : 'emerald';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'emerald');
+        }
+      })();
+    </script>
+
+    <!-- Structured Data (Schema.org) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Event",
+        "name": "استقبال شهر رمضان المبارك 1448 هـ - مسجد أبو عبيدة بن الجراح",
+        "startDate": "2027-02-08T00:00:00+01:00",
+        "description": "العد التنازلي الرسمي لاستقبال شهر رمضان المبارك 1448 هـ الموافق ليوم الاثنين 8 فيفري 2027 برعاية مسجد أبو عبيدة بن الجراح.",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "organizer": {
+          "@type": "PlaceOfWorship",
+          "name": "مسجد أبو عبيدة بن الجراح"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
